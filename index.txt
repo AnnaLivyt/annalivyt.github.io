@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anna Kopytko | Senior QA Engineer</title>
+<meta name="description" content="Anna Kopytko, Senior QA Engineer for mobile games and apps. 1,576 bugs found across 11 Unity games, AI-assisted QA and development.">
+<style>
+  :root { --bg:#0f1420; --panel:#171e2e; --line:#26304a; --text:#e8ecf4; --muted:#9aa6bf; --accent:#5ec2b7; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  nav { position:sticky; top:0; background:rgba(15,20,32,.92); border-bottom:1px solid var(--line); z-index:10; }
+  nav .wrap { display:flex; gap:18px; padding-top:12px; padding-bottom:12px; flex-wrap:wrap; font-size:14px; }
+  nav a { color:var(--muted); }
+  section { padding:56px 0; border-bottom:1px solid var(--line); }
+  h1 { font-size:42px; line-height:1.15; }
+  h2 { font-size:26px; margin-bottom:18px; }
+  h3 { font-size:18px; margin-bottom:6px; }
+  .role { color:var(--accent); font-size:18px; margin:8px 0 18px; }
+  .lead { color:var(--muted); max-width:720px; }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; margin-top:24px; }
+  .btn { border:1px solid var(--accent); padding:9px 16px; border-radius:8px; font-size:15px; }
+  .btn.primary { background:var(--accent); color:#0f1420; }
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:32px; }
+  .stat { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px; }
+  .stat b { display:block; font-size:28px; color:var(--accent); }
+  .stat span { color:var(--muted); font-size:14px; }
+  .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px; }
+  .meta { color:var(--muted); font-size:14px; margin-bottom:10px; }
+  .card ul { padding-left:18px; color:var(--text); }
+  .card li { margin-bottom:6px; }
+  .tools { color:var(--muted); font-size:13px; margin-top:10px; }
+  .steps { counter-reset:s; display:grid; gap:12px; }
+  .step { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px 16px 16px 56px; position:relative; }
+  .step::before { counter-increment:s; content:counter(s); position:absolute; left:16px; top:14px; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#0f1420; font-weight:700; text-align:center; line-height:28px; }
+  .bug { margin-bottom:16px; }
+  .bug ol { padding-left:20px; margin:6px 0; }
+  .label { color:var(--muted); font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; }
+  .tag { border:1px solid var(--line); border-radius:20px; padding:4px 12px; font-size:14px; color:var(--muted); }
+  .job { margin-bottom:18px; }
+  .job p { color:var(--muted); }
+  footer { padding:28px 0; color:var(--muted); font-size:13px; }
+  @media (max-width:720px) { h1 { font-size:32px; } .stats { grid-template-columns:repeat(2,1fr); } .grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a href="#games">Games</a><a href="#process">How I test</a><a href="#bugs">Bug reports</a><a href="#ai">AI projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header class="wrap">
+<section>
+  <h1>Anna Kopytko</h1>
+  <p class="role">Senior QA Engineer for mobile games and apps | AI-assisted QA and development</p>
+  <p class="lead">I make sure players don't meet the bugs that cost a game its ratings and revenue. As the only QA at Chill Play Games I wrote the test strategy and owned testing for 11 free-to-play mobile games, from tutorials and in-game economy to ads, purchases and app updates. Before that I headed a GIS department for 11 years that checked city planning documentation against official standards. Since 2026 I also build with AI: an agent platform for Booknet that I took from requirements to release on my own, and a Telegram channel that runs itself.</p>
+  <div class="stats">
+    <div class="stat"><b>4.5 years</b><span>in mobile game QA</span></div>
+    <div class="stat"><b>1,576</b><span>bugs reported</span></div>
+    <div class="stat"><b>11</b><span>games tested</span></div>
+    <div class="stat"><b>10M+</b><span>installs on the main title</span></div>
+  </div>
+  <div class="btns">
+    <a class="btn primary" href="#games">See my work</a>
+    <a class="btn" href="https://www.linkedin.com/in/anna-kopytko-a5011a160/">LinkedIn</a>
+    <a class="btn" href="https://github.com/AnnaLivyt">GitHub</a>
+    <a class="btn" href="cv.pdf">Download CV (PDF)</a>
+  </div>
+</section>
+</header>
+
+<main class="wrap">
+
+<section id="games">
+  <h2>Games I tested</h2>
+  <p class="lead" style="margin-bottom:20px">I tested 11 Unity games for Android and iOS at Chill Play Games. Every build got its own test run, and every bug went through report, fix and regression check.</p>
+  <div class="grid">
+    <div class="card"><h3><a href="https://play.google.com/store/apps/details?id=com.bastion.archers">Archery Bastions: Castle War</a></h3><p class="meta">Azur Games | 2022–2026 | 10M+ installs</p><p>903 bugs reported</p></div>
+    <div class="card"><h3><a href="https://play.google.com/store/apps/details?id=com.chillplay.overhit">Over Hit: Hero Fight</a></h3><p class="meta">Evilrogues | 2023–2024</p><p>149 bugs reported</p></div>
+    <div class="card"><h3><a href="https://play.google.com/store/apps/details?id=com.chillplay.overcore">Overcore Tower Defense TD</a></h3><p class="meta">Mankrik | 2024–2026</p><p>102 bugs reported</p></div>
+    <div class="card"><h3><a href="https://play.google.com/store/apps/details?id=defense.archery.kingdom">Thronehill: Kingdom Defense</a></h3><p class="meta">Mankrik | 2024–2026</p><p>79 bugs reported</p></div>
+  </div>
+  <p class="meta" style="margin-top:16px">Also tested: <a href="https://play.google.com/store/apps/details?id=merge.mall.puzzle">Perfect Merge 3D</a>, <a href="https://play.google.com/store/apps/details?id=com.chillplay.jurassiccity">Jurassic City Survival</a>, <a href="https://play.google.com/store/apps/details?id=cardboard.puzzle.craft">Cardboard Craft</a> and 4 more titles.</p>
+</section>
+
+<section id="process">
+  <h2>How I test</h2>
+  <div class="steps">
+    <div class="step"><h3>New build, new test run</h3><p>Each version gets its own test run and bug list, so the team sees exactly what changed between builds.</p></div>
+    <div class="step"><h3>Player paths first</h3><p>I start with what players meet first: the tutorial, the first sessions, rewards and the shop. Then gameplay, UI and edge cases.</p></div>
+    <div class="step"><h3>Break it on purpose</h3><p>I close the app mid-tutorial, update from an old build with saved progress, change the device time to test daily rewards and timers.</p></div>
+    <div class="step"><h3>Reports developers can act on</h3><p>Steps, expected and actual result, build version, reproduction rate, video, and app logs when there is an exception.</p></div>
+    <div class="step"><h3>Regression and release check</h3><p>I verify every fix, re-test related features and check whether an issue also exists in the live store version.</p></div>
+  </div>
+</section>
+
+<section id="bugs">
+  <h2>Bug report samples</h2>
+  <p class="lead" style="margin-bottom:20px">Three real reports, shortened and anonymized: game names, characters and build numbers are replaced with generic ones.</p>
+  <div class="card bug">
+    <h3>Game freezes after the tutorial is interrupted</h3><p class="meta">Urgent | fixed | mobile build, skills tutorial</p>
+    <p class="label">Steps to reproduce</p>
+    <ol><li>In the skills tutorial, claim the first skill.</li><li>Tap the button to get the second skill.</li><li>While the second skill animation is playing, close the app without tapping Claim.</li><li>Restart the app and open the skills menu.</li></ol>
+    <p><b>Expected:</b> the tutorial continues from the current step or counts as completed, and the game works.</p>
+    <p><b>Actual:</b> the game freezes on the step "Go to the skills menu" and cannot be continued.</p>
+  </div>
+  <div class="card bug">
+    <h3>A dead hero keeps shooting</h3><p class="meta">High | fixed | gameplay, reproduced with four different heroes</p>
+    <p class="label">Steps to reproduce</p>
+    <ol><li>Add a hero to the squad and start a level.</li><li>Let the hero die from enemy attacks.</li></ol>
+    <p><b>Expected:</b> after death the hero stops shooting and is no longer counted in the army strength indicator.</p>
+    <p><b>Actual:</b> the hero is still counted in the indicator, and its projectiles keep flying.</p>
+  </div>
+  <div class="card bug">
+    <h3>Double reward after an app update</h3><p class="meta">Normal | postponed by the team | update from an older build with saved progress</p>
+    <p class="label">Steps to reproduce</p>
+    <ol><li>On the old version, complete the first location.</li><li>Claim the location reward and, while on the transition screen, without tapping Attack, update the app to the new version.</li><li>Launch the app.</li></ol>
+    <p><b>Expected:</b> the player continues from the next location, and the reward is given once.</p>
+    <p><b>Actual:</b> the location transition starts again and the reward is given a second time; the reward received before the update is also kept.</p>
+  </div>
+</section>
+
+<section id="ai">
+  <h2>AI projects</h2>
+  <p class="lead" style="margin-bottom:20px">I build with two AI models that check each other: Codex writes the code, Claude Code reviews it. I write the requirements, plan the work and decide what ships.</p>
+  <div class="grid">
+    <div class="card"><h3>AI agent platform for Booknet</h3><p class="meta">Solo delivery since August 2026, from requirements to release v1.0.1</p>
+      <p style="margin-bottom:8px">An internal platform for author-relations managers: campaign-based outreach, checks against the author database, outreach drafts, CRM-style tracking and an assistant agent.</p>
+      <ul><li>As the only developer, reworked part of the earlier code and finished the project.</li><li>Wrote the product requirements document: numbered requirements with acceptance criteria, accepted by the client in October 2026.</li><li>Every change: a task spec, tests first, code by Codex, independent review by Claude Code, pull request and GitHub CI before merge.</li></ul>
+      <p class="tools">Codex, Claude Code, FastAPI, React, PostgreSQL, LangGraph, GitHub Actions</p></div>
+    <div class="card"><h3>Telegram channel on autopilot</h3><p class="meta">An agent that runs Booknet's book channel</p>
+      <ul><li>Picks books through the Booknet API by selection rules (no repeats for 14 days, weekly limits per author and genre).</li><li>Writes post texts with Claude by a style guide and makes images with Placid; 3 posts a day.</li><li>Tested on a staging channel, launched in July 2026 on Railway and handed over to the client.</li></ul>
+      <p class="tools">Claude API, Placid, Railway, Telegram Bot API</p></div>
+    <div class="card"><h3>Quality tools for AI-written code</h3><p class="meta">My own guardrails so AI agents can't merge broken code</p>
+      <ul><li>test-audit: checks which tests cover the changed code.</li><li>CI watcher and merge guard: nothing merges until GitHub checks pass.</li><li>6 custom Claude Code skills for reviewing code, tests and reviewer findings.</li></ul>
+      <p class="tools">Claude Code, GitHub Actions</p></div>
+    <div class="card"><h3>QA meets AI</h3><p class="meta">Since February 2026</p>
+      <p>I use AI to draft checklists, test reports and bug reports and to find the likely cause of a bug, and I check every result myself. A full end-to-end checklist now takes up to 4 hours instead of several days; a test report about an hour instead of 3–4.</p></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="job"><h3>QA Engineer (the only QA on the team), Chill Play Games</h3><p class="meta">Apr 2022 – Dec 2026 | Remote</p><p>Test strategy and documentation for 11 Unity mobile games for Android and iOS; 1,576 bugs found across 124 build test runs, about 60% fixed; tutorials, economy, ads, IAP, updates and regression.</p></div>
+  <div class="job"><h3>Senior QA Engineer (contract), Booknet iOS reading app</h3><p class="meta">Aug – Nov 2026 | Remote</p><p>Only QA on a new React Native app: 105 bug reports in two months, about 89% closed, including 8 blockers; sign-in, payments in the Apple sandbox, push, offline and reading sync; feature map, checklists and monthly QA audit reports.</p></div>
+  <div class="job"><h3>AI Developer (freelance), Booknet</h3><p class="meta">Jul 2026 – Present | Remote</p></div>
+  <div class="job"><h3>Head of Geoinformation Systems and Technologies Department, Kyiv City Master Plan Institute</h3><p class="meta">Apr 2011 – Jun 2022 | Kyiv</p></div>
+  <h2 style="margin-top:32px">Skills</h2>
+  <div class="tags">
+    <span class="tag">Manual testing</span><span class="tag">Mobile game QA</span><span class="tag">Regression testing</span><span class="tag">Bug reporting</span><span class="tag">Log analysis</span><span class="tag">FTUE</span><span class="tag">Monetization: ads and IAP</span><span class="tag">Android</span><span class="tag">iOS</span><span class="tag">Unity builds</span><span class="tag">TestFlight</span><span class="tag">Proxyman</span><span class="tag">ClickUp</span><span class="tag">Claude Code</span><span class="tag">Codex</span><span class="tag">AI agents</span>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Let's talk</h2>
+  <p class="lead">Based in Kyiv, Ukraine. Open to remote Senior QA roles in game development and to AI-assisted development projects.</p>
+  <div class="btns">
+    <a class="btn primary" href="mailto:annalevit1983@gmail.com">Email</a>
+    <a class="btn" href="https://www.linkedin.com/in/anna-kopytko-a5011a160/">LinkedIn</a>
+    <a class="btn" href="https://github.com/AnnaLivyt">GitHub</a>
+    <a class="btn" href="cv.pdf">Download CV (PDF)</a>
+  </div>
+</section>
+
+</main>
+<footer class="wrap">© 2026 Anna Kopytko</footer>
+</body>
+</html>
