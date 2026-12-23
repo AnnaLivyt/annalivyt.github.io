@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anna Kopytko | Senior QA Engineer</title>
-<meta name="description" content="Anna Kopytko, Senior QA Engineer for mobile games and apps. 1,576 bugs found across 11 Unity games, AI-assisted QA and development.">
+<title>Anna Kopytko | Senior QA Engineer | Manual, Mobile, Game, Web and AI/LLM Testing</title>
+<meta name="description" content="Anna Kopytko, Senior QA Engineer: 4.5+ years in QA, 2+ years of independent QA ownership, manual, mobile, game, web and API testing, AI-assisted QA and LLM testing, plus 11 years in GIS, 7 as head of department.">
 <style>
   :root { --bg:#0f1420; --panel:#171e2e; --line:#26304a; --text:#e8ecf4; --muted:#9aa6bf; --accent:#5ec2b7; }
   * { box-sizing:border-box; margin:0; padding:0; }
@@ -44,29 +44,33 @@
   .tag { border:1px solid var(--line); border-radius:20px; padding:4px 12px; font-size:14px; color:var(--muted); }
   .job { margin-bottom:18px; }
   .job p { color:var(--muted); }
+  .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .note { color:var(--muted); font-size:14px; margin-top:14px; }
+  .group { margin-bottom:14px; }
+  .group .label { margin-bottom:6px; display:block; }
   footer { padding:28px 0; color:var(--muted); font-size:13px; }
-  @media (max-width:720px) { h1 { font-size:32px; } .stats { grid-template-columns:repeat(2,1fr); } .grid { grid-template-columns:1fr; } }
+  @media (max-width:720px) { h1 { font-size:32px; } .stats { grid-template-columns:repeat(2,1fr); } .grid, .grid3 { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
 
 <nav><div class="wrap">
-  <a href="#games">Games</a><a href="#process">How I test</a><a href="#bugs">Bug reports</a><a href="#ai">AI projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+  <a href="#process">QA processes</a><a href="#mobile">Mobile &amp; game</a><a href="#web">Web &amp; API</a><a href="#ai">AI/LLM</a><a href="#gis">GIS &amp; leadership</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
 </div></nav>
 
 <header class="wrap">
 <section>
   <h1>Anna Kopytko</h1>
-  <p class="role">Senior QA Engineer for mobile games and apps | AI-assisted QA and development</p>
-  <p class="lead">I make sure players don't meet the bugs that cost a game its ratings and revenue. At Chill Play Games I tested 11 free-to-play mobile games, and from 2024, as the only QA, I wrote the test strategy and owned testing for all of them, from tutorials and in-game economy to ads, purchases and app updates. Before that I spent 11 years in GIS, the last 7 as head of a department that checked city planning documentation against official standards. Since 2026 I also build with AI: an internal agent platform for Booknet's team that I built on my own, and a Telegram channel that runs itself.</p>
+  <p class="role">Senior QA Engineer | Manual QA | Mobile, Game &amp; Web Testing | AI/LLM Testing</p>
+  <p class="lead">I help teams ship products their users can rely on. I have 4.5+ years in software quality assurance, including 2+ years of independent QA ownership: as the sole QA at a mobile game studio from 2024 and on Booknet's new iOS app, I planned the testing and built the QA process. My work covers manual testing, test strategy, mobile, game, web and API testing, and AI: I use AI in QA, test LLM answers and build AI tools myself. Before QA I spent 11 years in GIS, 7 of them as head of a department that checked spatial data and city planning documentation against official standards.</p>
   <div class="stats">
-    <div class="stat"><b>4.5 years</b><span>in mobile game QA</span></div>
-    <div class="stat"><b>1,576</b><span>bugs reported</span></div>
-    <div class="stat"><b>11</b><span>games tested</span></div>
-    <div class="stat"><b>10M+</b><span>installs on the main title</span></div>
+    <div class="stat"><b>4.5+ years</b><span>in QA, 2+ as the only QA</span></div>
+    <div class="stat"><b>1,576</b><span>bugs found in 11 Unity games</span></div>
+    <div class="stat"><b>105</b><span>bug reports for a new iOS app in two months</span></div>
+    <div class="stat"><b>11 years</b><span>in GIS, 7 as head of department</span></div>
   </div>
   <div class="btns">
-    <a class="btn primary" href="#games">See my work</a>
+    <a class="btn primary" href="#process">See my work</a>
     <a class="btn" href="https://www.linkedin.com/in/anna-kopytko-a5011a160/">LinkedIn</a>
     <a class="btn" href="https://github.com/AnnaLivyt">GitHub</a>
     <a class="btn" href="cv.pdf">Download CV (PDF)</a>
@@ -76,9 +80,36 @@
 
 <main class="wrap">
 
-<section id="games">
-  <h2>Games I tested</h2>
-  <p class="lead" style="margin-bottom:20px">I tested 11 Unity games for Android and iOS at Chill Play Games. Every build got its own test run, and every bug went through report, fix and regression check.</p>
+<section id="process">
+  <h2>QA processes</h2>
+  <p class="lead" style="margin-bottom:20px">As the sole QA at Chill Play Games from 2024 and on the Booknet iOS project, I built the process myself. These are the parts I introduced and what they gave the team.</p>
+  <div class="grid">
+    <div class="card"><h3>Defect life cycle</h3><p class="meta">Chill Play Games</p><p>Statuses for fix verification by QA and for decisions by the product manager, plus tags such as STORE for defects that earlier testing had missed in published versions. Fixes got checked before closure, stale bugs stopped piling up, and gaps in test coverage became visible.</p></div>
+    <div class="card"><h3>A shared QA document for the studio</h3><p class="meta">Chill Play Games</p><p>"Main" held the test strategy by testing type, a log of every build tested and a list of process problems with causes and options. The team could answer questions about any version without searching the bug tracker and could see which game areas were worth keeping checklists for.</p></div>
+    <div class="card"><h3>Bug tracking from scratch</h3><p class="meta">Booknet</p><p>Bugs used to be sent one by one in chats. I proposed and built a shared bug tracker organised by app feature, a map of 52 functions and about 75 checks. AI built test reports from the tracker, which sped up reporting and gave an objective view of release readiness.</p></div>
+    <div class="card"><h3>Requirements and test efficiency</h3><p class="meta">Chill Play Games</p><p>I turned short build descriptions into extended design documents for each version, which exposed gaps in requirements before testing. I also proposed debug tools for the slowest tests, which widened regression coverage within the same testing time.</p></div>
+  </div>
+
+  <h3 style="margin:32px 0 12px">How I test</h3>
+  <div class="steps">
+    <div class="step"><h3>Strategy before checklists</h3><p>I decide which testing types each area needs and where a checklist pays off, then plan the test run for each build.</p></div>
+    <div class="step"><h3>User paths first</h3><p>I start with what users meet first: sign-up, the tutorial, first sessions, purchases. Then the rest of the functionality, UI and edge cases.</p></div>
+    <div class="step"><h3>Break it on purpose</h3><p>Interrupted flows, updates from older builds with saved progress, offline and slow network, device time changes for timers and rewards.</p></div>
+    <div class="step"><h3>Reports developers can act on</h3><p>Steps, expected and actual result, build version, reproduction rate, video, and logs when there is an exception.</p></div>
+    <div class="step"><h3>Fix verification and regression</h3><p>Fixed bugs come back to me for verification before closure, and I re-test related features and check whether an issue also exists in the live version.</p></div>
+  </div>
+
+  <h3 style="margin:32px 0 12px">Bug report examples</h3>
+  <p class="lead" style="margin-bottom:16px">Short, anonymized summaries of real reports. Product names and reproduction steps are left out on purpose.</p>
+  <div class="grid">
+    <div class="card"><h3>Progress blocker after an interrupted tutorial</h3><p class="meta">Urgent | fixed</p><p>Closing the app at one specific tutorial step left the game unable to continue. The report gave exact steps, the expected and actual result and the build.</p></div>
+    <div class="card"><h3>Gameplay logic error</h3><p class="meta">High | fixed</p><p>A defeated unit kept acting in battle and was still counted in a strength indicator. I reproduced it with four different units to show it was not tied to one character.</p></div>
+  </div>
+</section>
+
+<section id="mobile">
+  <h2>Mobile &amp; game testing</h2>
+  <p class="lead" style="margin-bottom:20px">I tested 11 free-to-play Unity games for Android and iOS at Chill Play Games, from the first build to live updates: 1,576 bugs across 124 build test runs, about 60% fixed and only about 8% closed as not a bug. I focused on what drives revenue and retention: rewarded ads and purchases (about 250 bugs), tutorials and the first sessions (about 180) and the in-game economy (about 150). I tested the builds; my work in the Unity Editor itself is limited to basic familiarity.</p>
   <div class="grid">
     <div class="card"><h3><a href="https://play.google.com/store/apps/details?id=com.bastion.archers">Archery Bastions: Castle War</a></h3><p class="meta">Azur Games | 2022–2026 | 10M+ installs</p><p>903 bugs reported</p></div>
     <div class="card"><h3><a href="https://play.google.com/store/apps/details?id=com.chillplay.overhit">Over Hit: Hero Fight</a></h3><p class="meta">Evilrogues | 2023–2024</p><p>149 bugs reported</p></div>
@@ -86,79 +117,74 @@
     <div class="card"><h3><a href="https://play.google.com/store/apps/details?id=defense.archery.kingdom">Thronehill: Kingdom Defense</a></h3><p class="meta">Mankrik | 2024–2026</p><p>79 bugs reported</p></div>
   </div>
   <p class="meta" style="margin-top:16px">Also tested: <a href="https://play.google.com/store/apps/details?id=merge.mall.puzzle">Perfect Merge 3D</a>, <a href="https://play.google.com/store/apps/details?id=com.chillplay.jurassiccity">Jurassic City Survival</a>, <a href="https://play.google.com/store/apps/details?id=cardboard.puzzle.craft">Cardboard Craft</a> and 4 more titles.</p>
+  <div class="card" style="margin-top:20px"><h3>Booknet: new iOS reading app</h3><p class="meta">Contract | Sep–Oct 2026 | React Native, Expo, TestFlight</p>
+    <ul><li>The only QA, with no design mockups: 122 hours and about 20 TestFlight builds.</li><li>Reported 105 defects in two months, including 8 blockers and 17 critical issues; approximately 89% were closed.</li><li>Before release, found critical defects in authentication, payment validation, account recovery, App Store compliance and age-restricted content access, protecting sign-in, purchases and user accounts before launch.</li><li>Found push notification and account recovery defects that also affected the live web version: readers were not notified about new chapters from favourite authors, which cut reading, and users could lose access to their accounts and purchased books.</li><li>Covered sign-up, reading, library, search, payments in the Apple sandbox, push notifications, localization, offline mode and reading sync with the website; 2 monthly QA audit reports for the client.</li></ul></div>
 </section>
 
-<section id="process">
-  <h2>How I test</h2>
-  <div class="steps">
-    <div class="step"><h3>New build, new test run</h3><p>Each version gets its own test run and bug list, so the team sees exactly what changed between builds.</p></div>
-    <div class="step"><h3>Player paths first</h3><p>I start with what players meet first: the tutorial, the first sessions, rewards and the shop. Then gameplay, UI and edge cases.</p></div>
-    <div class="step"><h3>Break it on purpose</h3><p>I close the app mid-tutorial, update from an old build with saved progress, change the device time to test daily rewards and timers.</p></div>
-    <div class="step"><h3>Reports developers can act on</h3><p>Steps, expected and actual result, build version, reproduction rate, video, and app logs when there is an exception.</p></div>
-    <div class="step"><h3>Regression and release check</h3><p>I verify every fix, re-test related features and check whether an issue also exists in the live store version.</p></div>
-  </div>
-</section>
-
-<section id="bugs">
-  <h2>Bug report samples</h2>
-  <p class="lead" style="margin-bottom:20px">Three real reports, shortened and anonymized: game names, characters and build numbers are replaced with generic ones.</p>
-  <div class="card bug">
-    <h3>Game freezes after the tutorial is interrupted</h3><p class="meta">Urgent | fixed | mobile build, skills tutorial</p>
-    <p class="label">Steps to reproduce</p>
-    <ol><li>In the skills tutorial, claim the first skill.</li><li>Tap the button to get the second skill.</li><li>While the second skill animation is playing, close the app without tapping Claim.</li><li>Restart the app and open the skills menu.</li></ol>
-    <p><b>Expected:</b> the tutorial continues from the current step or counts as completed, and the game works.</p>
-    <p><b>Actual:</b> the game freezes on the step "Go to the skills menu" and cannot be continued.</p>
-  </div>
-  <div class="card bug">
-    <h3>A dead hero keeps shooting</h3><p class="meta">High | fixed | gameplay, reproduced with four different heroes</p>
-    <p class="label">Steps to reproduce</p>
-    <ol><li>Add a hero to the squad and start a level.</li><li>Let the hero die from enemy attacks.</li></ol>
-    <p><b>Expected:</b> after death the hero stops shooting and is no longer counted in the army strength indicator.</p>
-    <p><b>Actual:</b> the hero is still counted in the indicator, and its projectiles keep flying.</p>
-  </div>
-  <div class="card bug">
-    <h3>Double reward after an app update</h3><p class="meta">Normal | postponed by the team | update from an older build with saved progress</p>
-    <p class="label">Steps to reproduce</p>
-    <ol><li>On the old version, complete the first location.</li><li>Claim the location reward and, while on the transition screen, without tapping Attack, update the app to the new version.</li><li>Launch the app.</li></ol>
-    <p><b>Expected:</b> the player continues from the next location, and the reward is given once.</p>
-    <p><b>Actual:</b> the location transition starts again and the reward is given a second time; the reward received before the update is also kept.</p>
+<section id="web">
+  <h2>Web &amp; API testing</h2>
+  <p class="lead" style="margin-bottom:20px">Practical commercial experience from the Booknet project, where I tested the new iOS app alongside the existing website.</p>
+  <div class="grid3">
+    <div class="card"><h3>Web version checks</h3><p>I used the website as the reference for the new app and created test authors, books and chapters there to test the app's push notifications. Push notification and account recovery defects I found turned out to affect the live web version too.</p></div>
+    <div class="card"><h3>Request analysis in DevTools</h3><p>In the Network tab I checked whether actions on test data, such as adding a book or a chapter, reached the server. This helped isolate defects in the app and the web version.</p></div>
+    <div class="card"><h3>API traffic with Proxyman</h3><p>I inspected the app's HTTP requests and responses, including modifying them, and checked how the app behaves offline and on a slow network.</p></div>
   </div>
 </section>
 
 <section id="ai">
-  <h2>AI projects</h2>
-  <p class="lead" style="margin-bottom:20px">I build with two AI models that check each other: Codex writes the code, Claude Code reviews it. I write the requirements, plan the work and decide what ships.</p>
-  <div class="grid">
-    <div class="card"><h3>AI agent platform for Booknet</h3><p class="meta">Solo delivery from August to December 2026: v1.0.1, an internal platform the team has access to</p>
-      <p style="margin-bottom:8px">An internal platform for author-relations managers: campaign-based outreach, checks against the author database, outreach drafts, CRM-style tracking and an assistant agent.</p>
-      <ul><li>As the only developer, reworked part of the earlier code and finished the project.</li><li>Wrote the product requirements document: numbered requirements with acceptance criteria, accepted by the client in October 2026.</li><li>Every change: a task spec, tests first, code by Codex, independent review by Claude Code, pull request and GitHub CI before merge.</li></ul>
-      <p class="tools">Codex, Claude Code, FastAPI, React, PostgreSQL, GitHub Actions</p></div>
-    <div class="card"><h3>Telegram channel on autopilot</h3><p class="meta">An agent that runs Booknet's book channel</p>
-      <ul><li>Picks books through the Booknet API by selection rules (no repeats for 14 days, weekly limits per author and genre).</li><li>Writes post texts with Claude by a style guide and makes images with Placid; 3 posts a day.</li><li>Tested on a staging channel, launched in July 2026 on Railway and handed over to the client.</li></ul>
-      <p class="tools">Claude API, Placid, Railway, Telegram Bot API</p></div>
-    <div class="card"><h3>Quality tools for AI-written code</h3><p class="meta">My own guardrails so AI agents can't merge broken code</p>
-      <ul><li>test-audit: checks which tests cover the changed code.</li><li>CI watcher and merge guard: nothing merges until GitHub checks pass.</li><li>6 custom Claude Code skills for reviewing code, tests and reviewer findings.</li></ul>
-      <p class="tools">Claude Code, GitHub Actions</p></div>
-    <div class="card"><h3>QA meets AI</h3><p class="meta">Since February 2026</p>
-      <p>I use AI to draft checklists, test reports and bug reports and to find the likely cause of a bug, and I check every result myself. A full end-to-end checklist now takes up to 4 hours instead of several days; a test report about an hour instead of 3–4.</p></div>
+  <h2>AI/LLM</h2>
+  <p class="lead" style="margin-bottom:20px">Three different things: using AI to speed up QA work, testing what an LLM answers, and building AI tools myself.</p>
+  <div class="grid3">
+    <div class="card"><h3>AI-assisted QA</h3><p class="meta">Since February 2026</p><p>AI drafts checklists, test reports and bug reports and suggests the likely cause of a bug; I review the results. A full end-to-end checklist now takes up to 4 hours instead of several days, a test report about an hour instead of 3–4.</p></div>
+    <div class="card"><h3>LLM testing</h3><p class="meta">Agent platform and Telegram agent</p><p>Live checks of the model's answers caught what automated tests missed: a false fact, a broken response format in 5 of 5 runs and a prompt injection. I also checked AI-written posts for hallucinations.</p></div>
+    <div class="card"><h3>AI-assisted development</h3><p class="meta">Booknet, Jul–Dec 2026</p><p>Codex writes the code and Claude Code reviews it; I write the requirements, plan the work and decide what ships. Each change goes through tests, a pull request and GitHub CI.</p></div>
   </div>
+  <div class="grid" style="margin-top:16px">
+    <div class="card"><h3>AI agent platform for Booknet</h3><p class="meta">Sole developer, Aug–Dec 2026: v1.0.1, an internal platform the team has access to</p>
+      <ul><li>Helps author-relations managers write outreach letters and send them from the platform, decide whether an author is worth contacting and avoid repeat offers to authors who declined.</li><li>Helps spot when different author profiles belong to one person.</li><li>Wrote the product requirements document with acceptance criteria, accepted by the client in October 2026.</li></ul>
+      <p class="tools">Codex, Claude Code, FastAPI, React, PostgreSQL, GitHub Actions</p></div>
+    <div class="card"><h3>Telegram channel on autopilot</h3><p class="meta">Launched in July 2026 and handed over to the client</p>
+      <ul><li>Picks books through the Booknet API by selection rules, writes posts with Claude by a style guide and makes images with Placid.</li><li>Publishes 3 posts a day with no manual work.</li></ul>
+      <p class="tools">Claude API, Placid, Railway, Telegram Bot API</p></div>
+    <div class="card"><h3>Quality tools for AI-written code</h3><p class="meta">QA practice applied to development</p>
+      <ul><li><a href="https://github.com/AnnaLivyt/test-audit">test-audit</a>: shows which tests cover the changed code.</li><li>A CI watcher and a merge guard that wait for GitHub checks before a merge.</li><li>Custom Claude Code skills for reviewing code, tests and reviewer findings.</li></ul>
+      <p class="tools">Claude Code, GitHub Actions</p></div>
+  </div>
+</section>
+
+<section id="gis">
+  <h2>GIS &amp; leadership</h2>
+  <p class="lead" style="margin-bottom:20px">11 years at the Kyiv City Master Plan Institute: Leading Specialist (2011–2013), Chief Specialist (2013–2015), then head of the Geoinformation Systems and Technologies Department (2015–2022).</p>
+  <div class="grid">
+    <div class="card"><h3>Leading a team</h3><p>Led a department team of up to 4 and a cross-functional team of about 20 people from several departments on a city information resource project.</p></div>
+    <div class="card"><h3>Quality control of spatial data</h3><p>Checked planning documentation and spatial data against the standards of the city architecture department before handover.</p></div>
+    <div class="card"><h3>City planning documents in GIS</h3><p>Converted the Master Plan, the zoning plan, detailed plans and the historical and architectural plan into GIS format to Kyiv city planning cadastre standards. The approved detailed plans and the information resource were accepted by the city planning cadastre service.</p></div>
+    <div class="card"><h3>Data, automation and standards</h3><p>Automated analytics and summary tables for the city with ArcGIS database tools; built an approved symbol system, a building classifier and a coordinate catalog for planning zones, districts and blocks. Took part in a Kyiv–Leipzig specialist exchange on integrated urban development, organized by GIZ.</p></div>
+  </div>
+  <p class="tools">ArcGIS, AutoCAD, QGIS (basic)</p>
 </section>
 
 <section id="experience">
   <h2>Experience</h2>
-  <div class="job"><h3>Senior QA Engineer, Mobile Games, Chill Play Games</h3><p class="meta">Apr 2022 – Nov 2026 | Remote | QA Engineer 2022–2024, Senior QA Engineer and the only QA 2024–2026</p><p>Test strategy and documentation for 11 Unity mobile games for Android and iOS; 1,576 bugs found across 124 build test runs, about 60% fixed; tutorials, economy, ads, IAP, updates and regression.</p></div>
-  <div class="job"><h3>Senior QA Engineer (contract), Booknet iOS reading app</h3><p class="meta">Sep – Oct 2026 | Remote</p><p>Only QA on a new React Native app: 105 bug reports in two months, about 89% closed, including 8 blockers; sign-in, payments in the Apple sandbox, push, offline and reading sync; feature map, checklists and monthly QA audit reports. Set up bug tracking from scratch in a shared Google Sheets tracker by app feature, which gave the team an objective view of release readiness.</p></div>
-  <div class="job"><h3>AI Developer (freelance), Booknet</h3><p class="meta">Jul – Dec 2026 | Remote</p></div>
-  <div class="job"><h3>Head of Geoinformation Systems and Technologies Department, Kyiv City Master Plan Institute</h3><p class="meta">Apr 2011 – Jun 2022 | Kyiv | Leading Specialist 2011–2013, Chief Specialist 2013–2015, head of the department 2015–2022</p></div>
-  <h2 style="margin-top:32px">Skills</h2>
-  <div class="tags">
-    <span class="tag">Manual testing</span><span class="tag">Mobile game QA</span><span class="tag">Regression testing</span><span class="tag">Bug reporting</span><span class="tag">Log analysis</span><span class="tag">FTUE</span><span class="tag">Monetization: ads and IAP</span><span class="tag">Android</span><span class="tag">iOS</span><span class="tag">Unity builds</span><span class="tag">TestFlight</span><span class="tag">Proxyman</span><span class="tag">ClickUp</span><span class="tag">Claude Code</span><span class="tag">Codex</span><span class="tag">AI agents</span>
-  </div>
+  <div class="job"><h3>Senior QA Engineer, Mobile Games, Chill Play Games</h3><p class="meta">Apr 2022 – Nov 2026 | Remote | QA Engineer 2022–2024, Senior QA Engineer and the only QA 2024–2026</p><p>Test strategy, QA process and testing for 11 free-to-play Unity games for Android and iOS; 1,576 bugs across 124 build test runs, about 60% fixed.</p></div>
+  <div class="job"><h3>Senior QA Engineer, Mobile App (iOS, contract), Booknet</h3><p class="meta">Sep – Oct 2026 | Remote</p><p>The only QA on a new React Native reading app: 105 defects reported in two months, including 8 blockers and 17 critical issues, approximately 89% closed; bug tracking set up from scratch; web and API checks with DevTools and Proxyman.</p></div>
+  <div class="job"><h3>AI Developer (freelance), Booknet</h3><p class="meta">Jul – Dec 2026 | Remote</p><p>Sole developer of an internal AI agent platform and a Telegram content agent; LLM testing of both.</p></div>
+  <div class="job"><h3>Head of Geoinformation Systems and Technologies Department, Kyiv City Master Plan Institute</h3><p class="meta">Apr 2011 – Jun 2022 | Kyiv | Leading Specialist 2011–2013, Chief Specialist 2013–2015, head of the department 2015–2022</p><p>GIS projects for Kyiv, quality control of spatial data and planning documentation, team leadership.</p></div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="group"><span class="label">QA process</span><div class="tags"><span class="tag">Manual testing</span><span class="tag">Exploratory testing</span><span class="tag">Negative testing</span><span class="tag">Test strategy</span><span class="tag">Requirements analysis</span><span class="tag">Test documentation</span><span class="tag">Checklists and test cases</span><span class="tag">Defect management</span><span class="tag">Test coverage</span><span class="tag">Regression testing</span><span class="tag">Release testing</span></div></div>
+  <div class="group"><span class="label">Mobile and game</span><div class="tags"><span class="tag">Mobile QA</span><span class="tag">Game QA</span><span class="tag">Android</span><span class="tag">iOS</span><span class="tag">Unity games</span><span class="tag">React Native</span><span class="tag">Ads and IAP</span><span class="tag">FTUE</span><span class="tag">Game economy</span><span class="tag">TestFlight</span><span class="tag">ADB</span><span class="tag">Android Studio</span><span class="tag">StoreKit sandbox</span><span class="tag">Firebase</span></div></div>
+  <div class="group"><span class="label">Web and API</span><div class="tags"><span class="tag">Web testing</span><span class="tag">API traffic analysis</span><span class="tag">DevTools (Network)</span><span class="tag">Proxyman</span><span class="tag">Offline and slow network</span></div></div>
+  <div class="group"><span class="label">AI/LLM</span><div class="tags"><span class="tag">AI-assisted QA</span><span class="tag">LLM testing</span><span class="tag">Prompt injection checks</span><span class="tag">Claude Code</span><span class="tag">Codex</span><span class="tag">Claude API</span><span class="tag">AI agents</span><span class="tag">GitHub CI</span></div></div>
+  <div class="group"><span class="label">GIS and leadership</span><div class="tags"><span class="tag">ArcGIS</span><span class="tag">AutoCAD</span><span class="tag">Spatial data QC</span><span class="tag">GIS databases</span><span class="tag">Team leadership</span></div></div>
+  <div class="group"><span class="label">Tracking</span><div class="tags"><span class="tag">Jira</span><span class="tag">ClickUp</span><span class="tag">Google Sheets</span></div></div>
 </section>
 
 <section id="contact">
   <h2>Let's talk</h2>
-  <p class="lead">Based in Kyiv, Ukraine. Open to remote Senior QA roles in game development and to AI-assisted development projects.</p>
+  <p class="lead">Based in Kyiv, Ukraine. Open to Manual QA, Mobile QA, Game QA, Web QA, general QA and AI/LLM testing roles, and to GIS and geospatial data roles, from Middle to Lead, and Junior roles in a new specialization. Remote, or hybrid and on-site in Kyiv; full-time, contract or freelance (B2B).</p>
   <div class="btns">
     <a class="btn primary" href="mailto:annalevit1983@gmail.com">Email</a>
     <a class="btn" href="https://www.linkedin.com/in/anna-kopytko-a5011a160/">LinkedIn</a>
